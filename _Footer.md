@@ -1,0 +1,1 @@
+[Website](https://sashakib.github.io/qalam/) · [Docs on the website](https://sashakib.github.io/qalam/docs.html) · [Questions](https://sashakib.github.io/qalam/questions.html) · [Releases](https://github.com/SaShakib/qalam/releases) · [Source](https://github.com/SaShakib/qalam)
