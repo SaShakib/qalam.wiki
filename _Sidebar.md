@@ -23,6 +23,7 @@
 - [FAQ](FAQ)
 - [Troubleshooting](Troubleshooting)
 - [Uninstall](Uninstall)
+- [Code signing and privacy](Code-signing-and-privacy)
 
 **For developers**
 
