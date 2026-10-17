@@ -15,6 +15,7 @@
 - [Full key chart](Key-Chart)
 - [Settings](Settings)
 - [Shortcuts](Shortcuts)
+- [Qur'an: insert, read, search](Quran-insert-read-search)
 - [Fonts](Fonts)
 - [Updates](Updates)
 
